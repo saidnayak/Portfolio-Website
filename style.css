@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #222;
+}
+header {
+    background-color: #395bdf;
+    color: #fff;
+    padding: 2rem;
+    text-align: center;
+}
+section {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(57,91,223,0.05);
+}
+h1, h2 {
+    margin-bottom: 1rem;
+}
+ul {
+    list-style-type: disc;
+    margin-left: 2rem;
+}
